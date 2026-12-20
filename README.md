@@ -1,6 +1,8 @@
 # Sorting Boxes based in Height
 
-A Siemens TIA Portal V16 PLC project for sorting boxes by height. The project includes stops as part of the sorting sequence.
+I programmed this box-sorting project in **Siemens TIA Portal V16** and simulated it in **Factory I/O**. The project sorts boxes by height and uses stops as part of the sorting sequence.
+
+**PLC:** Siemens SIMATIC S7-300, **CPU 313C-2 DP** (`6ES7313-6CG04-0AB0`).
 
 ## How to open the project
 
