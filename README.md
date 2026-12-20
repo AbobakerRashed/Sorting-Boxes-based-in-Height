@@ -13,6 +13,10 @@ The video shows palletized boxes moving along the infeed conveyor to the sorting
 
 [Download the Factory I/O demo video (MP4)](https://github.com/Abobaker11/Sorting-Boxes-based-in-Height/releases/download/factory-io-demo/Sorting_Boxes_by_Height_Factory_IO_Demo.mp4)
 
+## Ladder logic
+
+[View the ladder logic (PDF)](Ladder%20Logic.pdf). This four-page TIA Portal export shows all 16 networks in `Main [OB1]`, including start/stop controls, pallet loading, height detection, and the left and right conveyor sequences.
+
 ## How to open the project
 
 1. Download [Sorting_Boxes_based_in_Height_TIA_V16.zip](https://github.com/Abobaker11/Sorting-Boxes-based-in-Height/raw/main/Sorting_Boxes_based_in_Height_TIA_V16.zip).
